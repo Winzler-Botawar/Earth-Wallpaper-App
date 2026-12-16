@@ -1,0 +1,4 @@
+storeFile=signing/earth-wallpaper-upload.jks
+storePassword=REPLACE_WITH_LOCAL_PASSWORD
+keyAlias=earth-wallpaper-upload
+keyPassword=REPLACE_WITH_LOCAL_PASSWORD

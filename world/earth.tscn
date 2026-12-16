@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3 uid="uid://voqle3jlcx7n"]
+
+[ext_resource type="Script" uid="uid://d18trmm1suds2" path="res://earth.gd" id="1"]
+
+[node name="Observatory" type="Node"]
+script = ExtResource("1")

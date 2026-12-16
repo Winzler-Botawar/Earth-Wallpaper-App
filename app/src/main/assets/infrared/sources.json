@@ -1,0 +1,32 @@
+[
+  {
+    "layer": "gibs-east",
+    "observedUtc": "2026-12-06T02:00:00+00:00",
+    "width": 4096,
+    "height": 2048
+  },
+  {
+    "layer": "gibs-west",
+    "observedUtc": "2026-12-06T02:10:00+00:00",
+    "width": 4096,
+    "height": 2048
+  },
+  {
+    "layer": "gibs-pacific",
+    "observedUtc": "2026-12-06T02:00:00+00:00",
+    "width": 4096,
+    "height": 2048
+  },
+  {
+    "layer": "eumetsat-meteosat",
+    "observedUtc": "2026-12-05T12:30:00+00:00",
+    "width": 4096,
+    "height": 4096
+  },
+  {
+    "layer": "eumetsat-indian",
+    "observedUtc": "2026-12-05T12:30:00+00:00",
+    "width": 4096,
+    "height": 4096
+  }
+]

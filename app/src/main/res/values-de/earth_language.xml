@@ -1,0 +1,124 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="ew_loading_earth">Loading Earth…</string>
+    <string name="ew_graphics">Grafik</string>
+    <string name="ew_clouds">Wolken</string>
+    <string name="ew_water">Wasser</string>
+    <string name="ew_view_and_controls">View and controls</string>
+    <string name="ew_wallpaper">Wallpaper</string>
+    <string name="ew_other">Other</string>
+    <string name="ew_licenses">Licenses</string>
+    <string name="ew_settings">Einstellungen</string>
+    <string name="ew_orbit">Orbit</string>
+    <string name="ew_moon">Moon</string>
+    <string name="ew_everest">Everest</string>
+    <string name="ew_night">Night</string>
+    <string name="ew_camera_joystick">Camera joystick</string>
+    <string name="ew_terrain_is_still_loading_wallpaper_unchanged">Terrain is still loading. Wallpaper unchanged.</string>
+    <string name="ew_lunar_altitude">Lunar altitude  </string>
+    <string name="ew_surface">Surface</string>
+    <string name="ew_loading">Loading…</string>
+    <string name="ew_setting_wallpaper_status">   Setting wallpaper…</string>
+    <string name="ew_wait_for_earth_to_appear">Wait for Earth to appear</string>
+    <string name="ew_preparing_current_view">Preparing current view</string>
+    <string name="ew_earth_is_still_loading">Earth is still loading</string>
+    <string name="ew_could_not_capture_view_try_again">Could not capture view. Try again.</string>
+    <string name="ew_live_wallpaper_set_refresh_interval_is">Live wallpaper set. Refresh interval is </string>
+    <string name="ew_min"> min</string>
+    <string name="ew_could_not_open_wallpaper_preview">Could not open wallpaper preview</string>
+    <string name="ew_could_not_save_wallpaper_preview">Could not save wallpaper preview</string>
+    <string name="ew_view_closed_try_again">View closed. Try again.</string>
+    <string name="ew_everest_requires_medium_or_high_graphics">Everest requires medium or high graphics</string>
+    <string name="ew_preparing_wallpaper">Preparing wallpaper</string>
+    <string name="ew_cancel_capture">Cancel capture</string>
+    <string name="ew_capture_canceled">Capture canceled</string>
+    <string name="ew_wait">Wait</string>
+    <string name="ew_earth_settings">Erd-Einstellungen</string>
+    <string name="ew_satellite_clouds">Satellite clouds</string>
+    <string name="ew_low_altitude_volumetric_clouds">Low-altitude volumetric clouds</string>
+    <string name="ew_cloud_quality_prefix">Cloud quality · </string>
+    <string name="ew_cloud_shadows">Cloud shadows</string>
+    <string name="ew_camera_prefix">Camera · </string>
+    <string name="ew_free">Free</string>
+    <string name="ew_follow_moon">Follow Moon</string>
+    <string name="ew_follow_earth">Follow Earth</string>
+    <string name="ew_fixed_in_space">Fixed in space</string>
+    <string name="ew_automatic_quality">Automatic quality</string>
+    <string name="ew_show_frame_rate">Show frame rate</string>
+    <string name="ew_show_location_marker">Show location marker</string>
+    <string name="ew_show_local_weather">Show local weather</string>
+    <string name="ew_reset_orbit">Reset orbit</string>
+    <string name="ew_set_live_wallpaper">Set live wallpaper</string>
+    <string name="ew_set_static_wallpaper">Set static wallpaper</string>
+    <string name="ew_set_scheduled_wallpaper_recommended">Set scheduled wallpaper (recommended)</string>
+    <string name="ew_data_and_licenses">Data and licenses</string>
+    <string name="ew_fly_to_everest">Fly to Everest</string>
+    <string name="ew_night_demo">Night demo</string>
+    <string name="ew_debug_show_scheduled_wallpaper_timestamp">Debug · Show scheduled wallpaper timestamp</string>
+    <string name="ew_water_quality_prefix">Wasser quality · </string>
+    <string name="ew_water_effects">Wasser effects</string>
+    <string name="ew_underwater_caustics_prefix">Underwater caustics · </string>
+    <string name="ew_graphics_prefix">Grafik · </string>
+    <string name="ew_switch_to_moon">Switch to Moon</string>
+    <string name="ew_setting_wallpaper">Setting wallpaper</string>
+    <string name="ew_cloud_quality">Cloud quality</string>
+    <string name="ew_camera">Camera</string>
+    <string name="ew_free_movement">Free movement</string>
+    <string name="ew_this_option_requires_a_powerful_phone_and_may_reduce_frame_rate">This option requires a powerful phone and may reduce frame rate.</string>
+    <string name="ew_applies_to_the_next_scheduled_wallpaper">Applies to the next scheduled wallpaper</string>
+    <string name="ew_water_quality">Wasser quality</string>
+    <string name="ew_underwater_caustics">Underwater caustics</string>
+    <string name="ew_graphics_terrain_and_textures">Grafik · Terrain and textures</string>
+    <string name="ew_refresh_interval_minutes">Refresh interval (minutes)</string>
+    <string name="ew_cancel">Abbrechen</string>
+    <string name="ew_continue">Continue</string>
+    <string name="ew_enter_a_positive_whole_number_of_minutes">Enter a positive whole number of minutes</string>
+    <string name="ew_close">Close</string>
+    <string name="ew_weather_updated">Weather updated</string>
+    <string name="ew_offline_showing_last_known_weather">Offline. Showing last known weather.</string>
+    <string name="ew_weather_unavailable_try_again_later">Weather unavailable. Try again later.</string>
+    <string name="ew_locating">Locating…</string>
+    <string name="ew_location_unavailable">Location unavailable</string>
+    <string name="ew_location_marked">Location marked</string>
+    <string name="ew_language">Language</string>
+    <string name="ew_language_info">Choose the language used by Earth Wallpaper.</string>
+    <string name="ew_set">Wallpaper set</string>
+    <string name="ew_failed">Could not set wallpaper</string>
+    <string-array name="ew_material_levels">
+        <item>High</item>
+        <item>Medium</item>
+        <item>Low</item>
+    </string-array>
+    <string-array name="ew_material_choices">
+        <item>High · Terrain 4× / Surface 8K / Stars 16K</item>
+        <item>Medium · Terrain 2× / Surface 4K / Stars 8K</item>
+        <item>Low · Terrain 1× / Surface 2K / Stars 4K · Minimum altitude ~4,500 km</item>
+    </string-array>
+    <string-array name="ew_water_levels">
+        <item>Low</item>
+        <item>Standard</item>
+        <item>High (GPU intensive)</item>
+    </string-array>
+    <string-array name="ew_caustic_levels">
+        <item>Off</item>
+        <item>Soft</item>
+        <item>Bright</item>
+    </string-array>
+    <string-array name="ew_cloud_levels">
+        <item>Low</item>
+        <item>Standard</item>
+        <item>High (may reduce frame rate)</item>
+        <item>Ultra (may significantly reduce frame rate)</item>
+    </string-array>
+    <string name="ew_language_label">Sprache · %1$s</string>
+    <string name="ew_language_title">Sprache</string>
+    <string-array name="ew_language_choices">
+        <item>Telefonsprache</item>
+        <item>Vereinfachtes Chinesisch</item>
+        <item>Englisch</item>
+        <item>Japanisch</item>
+        <item>Deutsch</item>
+        <item>Französisch</item>
+        <item>Spanisch</item>
+    </string-array>
+</resources>

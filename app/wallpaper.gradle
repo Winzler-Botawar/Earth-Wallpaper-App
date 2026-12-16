@@ -1,0 +1,45 @@
+// Generate the WallpaperService GLES program from the exact material edited in Godot.
+def shaderAssets = layout.buildDirectory.dir('generated/wallpaperAssets')
+def prepareWallpaper = tasks.register('generateWallpaperMaterial') {
+    inputs.files(rootProject.fileTree('world') { include '*.gd', '*.tscn', '*.gdshader', '*.gdshaderinc', 'project.godot' })
+    inputs.file(rootProject.file('tools/export_settings.gd'))
+    inputs.file(rootProject.file('tools/air.glsl'))
+    inputs.file(rootProject.file('world/earth_common.gdshaderinc'))
+    outputs.dir(shaderAssets)
+    doLast {
+        File folder = shaderAssets.get().asFile
+        folder.mkdirs()
+        ['earth':'wallpaper', 'orbit':'orbit', 'depth':'depth', 'cloud':'cloud', 'air':'air'].each { source, outputName ->
+            String uv = source in ['earth','orbit'] ? '(coords*vec2(0.5,-0.5)+0.5)' : '(coords*0.5+0.5)'
+            String body = rootProject.file(source == 'air' ? 'tools/air.glsl' : "world/${source}.gdshader").getText('UTF-8')
+                .replace('#include "res://earth_common.gdshaderinc"',rootProject.file('world/earth_common.gdshaderinc').getText('UTF-8'))
+                .replace('#include "res://earth_surface.gdshaderinc"',rootProject.file('world/earth_surface.gdshaderinc').getText('UTF-8'))
+                .replace('shader_type canvas_item;', '#version 300 es\nprecision highp float;\nprecision highp int;\nprecision highp sampler2DArray;\nprecision highp sampler2D;\nin highp vec2 coords;\nout vec4 COLOR;')
+                .replace('render_mode unshaded, blend_disabled;', '')
+                .replaceAll(/ : filter_[a-z_]+, repeat_disable;/, ';')
+                .replace('void fragment()', 'void main()')
+                .replace('reconstructCloud(UV,terrain,FRAGCOORD.xy,eye,ray,vol)', 'textureLod(t_cloudLayer,UV,0.0)')
+                .replaceAll(/\bFRAGCOORD\b/, 'gl_FragCoord')
+                .replaceAll(/\bUV\b/, uv)
+            if (source == 'air') body = body.replace('out vec4 COLOR;', 'layout(location=0) out vec4 transmissionOut;\nlayout(location=1) out vec4 radianceOut;')
+            new File(folder,outputName+'.frag').setText(body,'UTF-8')
+        }
+        project.copy {
+            from rootProject.file('world')
+            include '*.gd', '*.gdshader', '*.gdshaderinc', '*.tscn'
+            into folder
+        }
+        String editor = providers.environmentVariable('GODOT_EDITOR').orElse('D:/Godot/Godot_v4.4.1-stable_win64_console.exe').get()
+        def result = new ProcessBuilder(editor, '--headless', '--path', rootProject.file('world').absolutePath,
+                '--script', rootProject.file('tools/export_settings.gd').absolutePath, '--',
+                new File(folder,'project.binary').absolutePath).redirectErrorStream(true).start()
+        String output = result.inputStream.getText('UTF-8')
+        if (result.waitFor()!=0) throw new GradleException("Godot project export failed: "+output)
+        File cache = new File(folder,'.godot/global_script_class_cache.cfg')
+        cache.parentFile.mkdirs()
+        cache.setText('list=Array[Dictionary]([])\n','UTF-8')
+    }
+}
+android.sourceSets.main.assets.srcDir(shaderAssets.get().asFile)
+tasks.named('preBuild').configure { dependsOn prepareWallpaper }
+

@@ -62,6 +62,10 @@ public final class GodotEarthActivity extends org.godotengine.godot.GodotActivit
     boolean benchmarkLegacyDepth;
     @Override public void onCreate(Bundle b){
         stagedEco=b==null?null:b.getString("stagedEco");state=EarthState.preview(this);configureBenchmark();renderState=state.renderCopy();super.onCreate(b);getWindow().getDecorView().setSystemUiVisibility(5894);
+        if(android.os.Build.VERSION.SDK_INT>=33){
+            getOnBackInvokedDispatcher().registerOnBackInvokedCallback(
+                android.window.OnBackInvokedDispatcher.PRIORITY_DEFAULT,this::onBackPressed);
+        }
         root=new FrameLayout(this);addContentView(root,new FrameLayout.LayoutParams(-1,-1));
         surface=new android.view.View(this);root.addView(surface);safeControls();surface.setOnTouchListener(this::touch);
         status=new TextView(this);status.setTextColor(-1);status.setShadowLayer(3,1,1,Color.BLACK);place(status,-2,-2,Gravity.TOP|Gravity.LEFT,12,14);

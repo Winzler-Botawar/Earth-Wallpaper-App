@@ -1,6 +1,6 @@
 # 地球动态壁纸 · Godot
 
-应用名为 Earth Wallpaper，Android 包名为 `studio.earth.godot.preview049`，当前版本为 `v0.1`（versionCode 61）。在 Godot 4.4.1 编辑器里打开 `world/project.godot`。电脑预览支持左键绕地球拖动、滚轮缩放、右键转动观察方向，使用随包地球、星图和云底图。完整的传感器、瓦片流送、实时天气和系统壁纸入口在 Android 应用里。
+应用名为 Earth Wallpaper，Android 包名为 `studio.earth.godot`，当前版本为 `v0.1`（versionCode 62）。在 Godot 4.4.1 编辑器里打开 `world/project.godot`。电脑预览支持左键绕地球拖动、滚轮缩放、右键转动观察方向，使用随包地球、星图和云底图。完整的传感器、瓦片流送、实时天气和系统壁纸入口在 Android 应用里。
 
 ## 构建
 
@@ -10,7 +10,10 @@
 
 调试构建运行 `.\gradlew.bat :app:assembleDebug`。发布构建需将已有上传密钥安全迁移到 `signing/earth-wallpaper-upload.jks`，并将 `signing.properties.example` 复制为 `signing.properties`，在本机填写密码。密钥和密码文件均已排除提交。后续更新继续使用同一上传密钥。
 
-发布 App Bundle 运行 `.\gradlew.bat :app:bundleRelease`，输出为 `app/build/outputs/bundle/release/app-release.aab`。
+发布 App Bundle 运行 .\gradlew.bat :app:bundleRelease，输出为 app/build/outputs/bundle/release/app-release.aab。
+
+隐私政策页面位于 privacy-policy.html。启用 GitHub Pages 后，可使用
+https://winzler-botawar.github.io/Earth-Wallpaper-App/privacy-policy.html 作为 Google Play 的隐私政策网址。
 
 ## 渲染与数据
 
@@ -33,3 +36,4 @@ Android 交互预览的大气以半宽、半高计算，再根据地形深度合
 ## 真机对照
 
 用 `python tools/presented_frames.py --serial <设备序列号> --package <包名>` 对已打开的静止场景采样。Godot 可从正常预览 Activity 复现场景，例如 `adb shell am start -S -n studio.earth.godot/studio.earth.filament.GodotEarthActivity --es earth_scene mountain --ez adaptive false`。场景参数支持 day、night、mountain。此入口为独立测试视角，常规启动时恢复用户保存的视角。基准表见 `benchmarks.csv`。
+

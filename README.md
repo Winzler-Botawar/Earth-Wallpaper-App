@@ -1,6 +1,6 @@
 # 地球动态壁纸 · Godot
 
-应用名为 Earth Wallpaper，Android 包名为 `studio.earth.godot`，当前版本为 `v0.1`（versionCode 62）。在 Godot 4.4.1 编辑器里打开 `world/project.godot`。电脑预览支持左键绕地球拖动、滚轮缩放、右键转动观察方向，使用随包地球、星图和云底图。完整的传感器、瓦片流送、实时天气和系统壁纸入口在 Android 应用里。
+应用名为 Earth Wallpaper，Android 包名为 `studio.earth.godot`，当前版本为 `v0.1`（versionCode 63）。在 Godot 4.4.1 编辑器里打开 `world/project.godot`。电脑预览支持左键绕地球拖动、滚轮缩放、右键转动观察方向，使用随包地球、星图和云底图。完整的传感器、瓦片流送、实时天气和系统壁纸入口在 Android 应用里。
 
 ## 构建
 

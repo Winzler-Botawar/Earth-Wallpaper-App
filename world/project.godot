@@ -10,7 +10,7 @@ config_version=5
 
 [application]
 
-config/name="Earth Observatory · Godot"
+config/name="Earth Wallpaper"
 run/main_scene="res://earth.tscn"
 config/features=PackedStringArray("4.4", "GL Compatibility")
 run/max_fps=0
